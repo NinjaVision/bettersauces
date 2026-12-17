@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap');
+:root{--char:#1f1d1b;--char2:#2b2825;--ink:#f3eee8;--muted:#b9b0a6;--fire:#e8531e;--fire2:#ff7a3d;--line:#3a3632}
+*{box-sizing:border-box}
+body{margin:0;background:var(--char);color:var(--ink);font:17px/1.65 'Source Sans 3',system-ui,sans-serif}
+a{color:var(--fire2)}
+h1,h2,h3{font-family:'Oswald',Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:.2em 0}
+h2{font-size:1.7rem;margin-top:2em;color:var(--fire2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--char2)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px}
+.logo{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.5rem;color:var(--ink);text-decoration:none;text-transform:uppercase}
+.logo span{color:var(--fire)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+nav a:hover{color:var(--fire2)}
+.hero{padding:70px 0 50px;border-bottom:1px solid var(--line)}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:620px}
+.btn{display:inline-block;background:var(--fire);color:#fff;padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:600;border:0;font-size:1rem;cursor:pointer}
+.btn:hover{background:var(--fire2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:40px 0}
+.card{background:var(--char2);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{margin-top:0}
+.note{background:#2f2117;border-left:4px solid var(--fire);padding:14px 18px;border-radius:4px;margin:24px 0}
+.tag{display:inline-block;font-size:.8rem;background:var(--fire);color:#fff;padding:2px 8px;border-radius:3px;text-transform:uppercase;font-weight:600}
+main{padding-bottom:60px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:24px 0}
+footer a{color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:20px 0}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+th{font-family:'Oswald',sans-serif;text-transform:uppercase;color:var(--fire2)}
